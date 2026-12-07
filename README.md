@@ -87,7 +87,7 @@ industry-relevant clinical research skills through
 structured learning and practical training can explore
 the programs offered by LLRI.
 
-Visit [LLRI's Clinical Research Training Institute in Bangalore](https://llri.in/clinical-research-training-institute-in-bangalore/)
+Visit LLRI's [Clinical Research Training Institute in Bangalore](https://llri.in/clinical-research-training-institute-in-bangalore/)
 to learn more about the curriculum, eligibility,
 training opportunities and career support.
 
