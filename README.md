@@ -1,19 +1,33 @@
 
 # Clinical Research Learning Resources & Career Roadmap
 
-An educational initiative by Learning Labb Research
-Institute (LLRI), Bangalore, designed to help life science,
-pharmacy and healthcare graduates explore clinical research.
+An educational initiative by Learning Labb Research Institute
+(LLRI), Bangalore, India.
+
+This repository provides free learning resources, interview
+preparation material, synthetic clinical trial datasets and
+practical Python exercises for life science, pharmacy,
+biotechnology and healthcare graduates.
+
+## Learning Resources
+
+| Resource | Description |
+| --- | --- |
+| [Clinical Research Career Roadmap](clinical-research-career-roadmap.md) | Step-by-step career and skill development guide |
+| [GCP Learning Checklist](gcp-learning-checklist.md) | Good Clinical Practice self-assessment checklist |
+| [Clinical Trial Phases](clinical-trial-phases.md) | Beginner-friendly clinical trial phases guide |
+| [Clinical Research Interview Questions](clinical-research-interview-questions.md) | 20 interview questions and answers for freshers |
+| [Sample Clinical Trial Dataset](sample-clinical-trial-dataset.csv) | Synthetic dataset for practical CDM exercises |
+| [Clinical Data Validation Tool](clinical-data-validation.py) | Python script for identifying data quality issues |
 
 ## Clinical Research Learning Roadmap
 
 ### Phase 1: Fundamentals
 
-- Introduction to Clinical Research
-- Phases of Clinical Trials
-- Drug Development Process
+- Clinical Research and Clinical Trials
+- Drug Discovery and Development
 - Good Clinical Practice (GCP)
-- Research Ethics and Patient Safety
+- Research Ethics and Participant Safety
 
 ### Phase 2: Technical Skills
 
@@ -26,54 +40,83 @@ pharmacy and healthcare graduates explore clinical research.
 
 ### Phase 3: Practical Learning
 
+- Clinical Trial Data Analysis
 - Case Report Form Exercises
-- Clinical Trial Case Studies
-- Synthetic Clinical Research Datasets
-- Adverse Event Reporting Exercises
-- Clinical Research Documentation Templates
+- Adverse Event Documentation
+- Clinical Data Validation
+- Data Quality Assessment
 
 ### Phase 4: Career Preparation
 
-- Clinical Research Coordinator (CRC)
-- Clinical Research Associate (CRA)
+- Clinical Research Coordinator
+- Clinical Research Associate
 - Clinical Data Management Associate
 - Pharmacovigilance Associate
 - Medical Writer
 
-## Clinical Research Training Opportunities in Bangalore
+## Practical Clinical Data Management Project
 
-Life science, pharmacy and healthcare graduates
-looking to develop structured clinical research skills
-can explore diploma and advanced diploma programs
-at LLRI.
+This repository includes a synthetic clinical trial
+dataset containing 25 records and 10 data fields.
 
-Learn more about the curriculum, eligibility,
-learning opportunities and career support at
-[LLRI's Clinical Research Training Institute in Bangalore](https://llri.in/clinical-research-training-institute-in-bangalore/).
+The dataset includes intentional errors for practicing:
 
-## Practice Exercise
+- Missing data identification
+- Duplicate record detection
+- Date validation
+- Age validation
+- Data quality assessment
 
-Create a fictional clinical trial dataset containing:
+### How to Run the Python Tool
 
-- Participant ID
-- Visit Number
-- Visit Date
-- Study Group
-- Adverse Event Status
-- Missing Data Status
+1. Download or clone this repository.
+2. Install Python 3 if it is not already installed.
+3. Open a terminal inside the repository folder.
+4. Run the following command:
 
-Identify missing values, duplicate records and
-inconsistent visit dates.
+    python clinical-data-validation.py
 
-Use synthetic data only. Never include real patient
-information.
+No additional Python packages are required.
+
+The expected validation result is six data quality issues.
+
+## Clinical Research Training in Bangalore
+
+Life science and healthcare graduates looking to develop
+industry-relevant clinical research skills through
+structured learning and practical training can explore
+the programs offered by LLRI.
+
+Visit [LLRI's Clinical Research Training Institute in Bangalore](https://llri.in/clinical-research-training-institute-in-bangalore/)
+to learn more about the curriculum, eligibility,
+training opportunities and career support.
+
+## Who Can Use These Resources?
+
+- B.Sc. and M.Sc. graduates
+- B.Pharm and M.Pharm graduates
+- Biotechnology graduates
+- Microbiology graduates
+- Nursing and healthcare graduates
+- Clinical research aspirants
+
+## Official References
+
+- [International Council for Harmonisation](https://www.ich.org/)
+- [ClinicalTrials.gov](https://clinicaltrials.gov/)
+- [Central Drugs Standard Control Organisation](https://cdsco.gov.in/)
+- [U.S. Food and Drug Administration](https://www.fda.gov/)
 
 ## Disclaimer
 
-These resources are intended for educational purposes
-and do not replace professional or regulatory guidance.
+All datasets in this repository are synthetic and intended
+for educational purposes only.
+
+These resources do not replace professional training,
+clinical judgment or applicable regulatory requirements.
 
 ## Maintained By
 
 Learning Labb Research Institute (LLRI)
+
 Bangalore, Karnataka, India.
